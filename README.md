@@ -22,4 +22,3 @@ Keep each crystal in the green zone until its bar fills, before time or charge r
 
 ## Test
 `node tests/playthrough.js`
-s
