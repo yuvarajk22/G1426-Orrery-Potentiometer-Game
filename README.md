@@ -1,7 +1,7 @@
 # Orrery Potentiometer (G1426)
 
 A 2D resource management game built with HTML5 Canvas and plain JavaScript. No build step: open `index.html`.
-
+ 
 ## Goal
 Keep each crystal in the green zone until its bar fills, before time or charge runs out.
  
