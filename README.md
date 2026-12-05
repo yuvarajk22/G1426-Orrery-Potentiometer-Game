@@ -5,7 +5,7 @@ A 2D resource management game built with HTML5 Canvas and plain JavaScript. No b
 ## Goal
 Keep each crystal in the green zone until its bar fills, before time or charge runs out.
   
-## Controls 
+## Controls  
 | Action | Input |
 |---|---|
 | Slide the potentiometer | A / D, left / right arrows, or drag the knob |
